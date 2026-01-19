@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MenuManager", "MenuManager\MenuManager.csproj", "{6D80958E-4A46-449A-8EBB-D9092C93ECEF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D36797CC-B33C-4F84-9A89-8FC2B178E6D2} = {D36797CC-B33C-4F84-9A89-8FC2B178E6D2}
+		{7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4} = {7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4}
+		{F98566FA-F3ED-4972-9313-F384D05BE4C5} = {F98566FA-F3ED-4972-9313-F384D05BE4C5}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{4C4F505F-A882-4274-8061-BA429ADE76C7}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MenuCore", "MenuCore\MenuCore.csproj", "{D36797CC-B33C-4F84-9A89-8FC2B178E6D2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MenuRepository", "MenuRepository\MenuRepository.csproj", "{7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D36797CC-B33C-4F84-9A89-8FC2B178E6D2} = {D36797CC-B33C-4F84-9A89-8FC2B178E6D2}
+		{689E536F-03E0-437D-9B85-FDEA61F4F28F} = {689E536F-03E0-437D-9B85-FDEA61F4F28F}
+	EndProjectSection
+EndProject
+Project("{42EA0DBD-9CF1-443E-919E-BE9C484E4577}") = "Dishes", "Dishes\Dishes.sqlproj", "{689E536F-03E0-437D-9B85-FDEA61F4F28F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MenuApplication", "MenuApplication\MenuApplication.csproj", "{F98566FA-F3ED-4972-9313-F384D05BE4C5}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D36797CC-B33C-4F84-9A89-8FC2B178E6D2} = {D36797CC-B33C-4F84-9A89-8FC2B178E6D2}
+		{7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4} = {7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6D80958E-4A46-449A-8EBB-D9092C93ECEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D80958E-4A46-449A-8EBB-D9092C93ECEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D80958E-4A46-449A-8EBB-D9092C93ECEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D80958E-4A46-449A-8EBB-D9092C93ECEF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D36797CC-B33C-4F84-9A89-8FC2B178E6D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D36797CC-B33C-4F84-9A89-8FC2B178E6D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D36797CC-B33C-4F84-9A89-8FC2B178E6D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D36797CC-B33C-4F84-9A89-8FC2B178E6D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E1385C8-685C-4CF3-B20D-C8A9EDB1D3F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{689E536F-03E0-437D-9B85-FDEA61F4F28F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{689E536F-03E0-437D-9B85-FDEA61F4F28F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{689E536F-03E0-437D-9B85-FDEA61F4F28F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{689E536F-03E0-437D-9B85-FDEA61F4F28F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F98566FA-F3ED-4972-9313-F384D05BE4C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F98566FA-F3ED-4972-9313-F384D05BE4C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F98566FA-F3ED-4972-9313-F384D05BE4C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F98566FA-F3ED-4972-9313-F384D05BE4C5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

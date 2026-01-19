@@ -1,0 +1,12 @@
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\bin\Debug\net9.0\Menu.Core.deps.json
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\bin\Debug\net9.0\Menu.Core.dll
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\bin\Debug\net9.0\Menu.Core.pdb
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\Menu.Core.csproj.AssemblyReference.cache
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\Menu.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\Menu.Core.AssemblyInfoInputs.cache
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\Menu.Core.AssemblyInfo.cs
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\Menu.Core.csproj.CoreCompileInputs.cache
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\Menu.Core.dll
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\refint\Menu.Core.dll
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\Menu.Core.pdb
+C:\Users\weret\RiderProjects\MenuManager\Menu.Core\obj\Debug\net9.0\ref\Menu.Core.dll

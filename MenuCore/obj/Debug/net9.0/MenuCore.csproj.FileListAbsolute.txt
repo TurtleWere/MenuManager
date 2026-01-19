@@ -1,0 +1,12 @@
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\bin\Debug\net9.0\MenuCore.deps.json
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\bin\Debug\net9.0\MenuCore.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\bin\Debug\net9.0\MenuCore.pdb
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\MenuCore.csproj.AssemblyReference.cache
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\MenuCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\MenuCore.AssemblyInfoInputs.cache
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\MenuCore.AssemblyInfo.cs
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\MenuCore.csproj.CoreCompileInputs.cache
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\MenuCore.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\refint\MenuCore.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\MenuCore.pdb
+C:\Users\weret\RiderProjects\MenuManager\MenuCore\obj\Debug\net9.0\ref\MenuCore.dll

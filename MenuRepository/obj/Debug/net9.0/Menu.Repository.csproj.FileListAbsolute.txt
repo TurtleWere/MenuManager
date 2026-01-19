@@ -1,0 +1,5 @@
+C:\Users\weret\RiderProjects\MenuManager\Menu.Repository\obj\Debug\net9.0\Menu.Repository.csproj.AssemblyReference.cache
+C:\Users\weret\RiderProjects\MenuManager\Menu.Repository\obj\Debug\net9.0\Menu.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\weret\RiderProjects\MenuManager\Menu.Repository\obj\Debug\net9.0\Menu.Repository.AssemblyInfoInputs.cache
+C:\Users\weret\RiderProjects\MenuManager\Menu.Repository\obj\Debug\net9.0\Menu.Repository.AssemblyInfo.cs
+C:\Users\weret\RiderProjects\MenuManager\Menu.Repository\obj\Debug\net9.0\Menu.Repository.csproj.CoreCompileInputs.cache

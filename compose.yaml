@@ -1,0 +1,7 @@
+﻿services:
+  menumanager:
+    image: menumanager
+    build:
+      context: .
+      dockerfile: MenuManager/Dockerfile
+

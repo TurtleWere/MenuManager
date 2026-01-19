@@ -1,0 +1,17 @@
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\bin\Debug\net9.0\MenuApplication.deps.json
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\bin\Debug\net9.0\MenuApplication.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\bin\Debug\net9.0\MenuApplication.pdb
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\bin\Debug\net9.0\MenuCore.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\bin\Debug\net9.0\MenuRepository.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\bin\Debug\net9.0\MenuCore.pdb
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\bin\Debug\net9.0\MenuRepository.pdb
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuApplication.csproj.AssemblyReference.cache
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuApplication.AssemblyInfoInputs.cache
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuApplication.AssemblyInfo.cs
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuApplication.csproj.CoreCompileInputs.cache
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuAppl.9809BE0D.Up2Date
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuApplication.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\refint\MenuApplication.dll
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\MenuApplication.pdb
+C:\Users\weret\RiderProjects\MenuManager\MenuApplication\obj\Debug\net9.0\ref\MenuApplication.dll
